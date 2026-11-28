@@ -19,7 +19,7 @@
             "open_issues": 24,
             "owner": "gpakosz",
             "repo": ".tmux",
-            "stars": 25478,
+            "stars": 25476,
             "topics": [
               "cli",
               "conf",
@@ -196,7 +196,7 @@
             "open_issues": 97,
             "owner": "tmuxinator",
             "repo": "tmuxinator",
-            "stars": 13744,
+            "stars": 13745,
             "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
@@ -237,11 +237,11 @@
             "id": 12398170,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-25T03:04:41Z",
+            "last_commit": "2026-11-28T13:14:25Z",
             "open_issues": 142,
             "owner": "tmux-python",
             "repo": "tmuxp",
-            "stars": 4602,
+            "stars": 4603,
             "topics": [
               "cli",
               "cli-utilities",
@@ -310,7 +310,7 @@
             "open_issues": 53,
             "owner": "joshmedeski",
             "repo": "sesh",
-            "stars": 2943,
+            "stars": 2944,
             "topics": [
               "productivity",
               "session-management",
@@ -409,7 +409,7 @@
             "open_issues": 53,
             "owner": "omerxx",
             "repo": "tmux-sessionx",
-            "stars": 1410,
+            "stars": 1411,
             "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
@@ -426,7 +426,7 @@
             "id": 59409425,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T01:29:03Z",
+            "last_commit": "2026-11-28T13:27:32Z",
             "open_issues": 142,
             "owner": "tmux-python",
             "repo": "libtmux",
@@ -485,7 +485,7 @@
             "open_issues": 0,
             "owner": "fabioluciano",
             "repo": "tmux-powerkit",
-            "stars": 622,
+            "stars": 623,
             "topics": [
               "tmux",
               "tmux-framework",
@@ -641,7 +641,7 @@
             "open_issues": 1,
             "owner": "predatorray",
             "repo": "kubectl-tmux-exec",
-            "stars": 140,
+            "stars": 141,
             "topics": [
               "krew-plugin",
               "kubectl",
@@ -817,6 +817,27 @@
         },
         {
           "node_type": "item",
+          "title": "tmux-lazy-restore",
+          "description": "A session manager that allows sessions to be lazily restored in order to save memory and CPU cycles.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A tmux session manager plugin that allows sessions to be lazily restored in order to save memory and processing power, when compared to other session managers which generally restore all of your sessions at once.",
+            "homepage": null,
+            "id": 1027340977,
+            "language": "Shell",
+            "license": "MIT",
+            "last_commit": "2026-01-29T00:40:49Z",
+            "open_issues": 3,
+            "owner": "bcampolo",
+            "repo": "tmux-lazy-restore",
+            "stars": 47,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:22:04.796Z"
+        },
+        {
+          "node_type": "item",
           "title": "tmuxpair",
           "description": "Command line script for setting up a temporary tmux session for pair programming",
           "children": [],
@@ -839,27 +860,6 @@
               "terminal",
               "tmux"
             ]
-          },
-          "first_seen": "2026-08-28T20:22:04.796Z"
-        },
-        {
-          "node_type": "item",
-          "title": "tmux-lazy-restore",
-          "description": "A session manager that allows sessions to be lazily restored in order to save memory and CPU cycles.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A tmux session manager plugin that allows sessions to be lazily restored in order to save memory and processing power, when compared to other session managers which generally restore all of your sessions at once.",
-            "homepage": null,
-            "id": 1027340977,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-01-29T00:40:49Z",
-            "open_issues": 3,
-            "owner": "bcampolo",
-            "repo": "tmux-lazy-restore",
-            "stars": 46,
-            "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
         },
@@ -948,7 +948,7 @@
             "open_issues": 1,
             "owner": "AranBorkum",
             "repo": "tmux-cookie-cutter",
-            "stars": 23,
+            "stars": 24,
             "topics": [
               "tmux",
               "tmux-plugin",
@@ -1348,7 +1348,7 @@
             "open_issues": 104,
             "owner": "SeemSeam",
             "repo": "claude_codex_bridge",
-            "stars": 3635,
+            "stars": 3637,
             "topics": [
               "ai-coding",
               "ai-collaboration",
@@ -1386,11 +1386,11 @@
             "id": 968983324,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-21T19:39:04Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-27T19:08:13Z",
+            "open_issues": 3,
             "owner": "alvinunreal",
             "repo": "tmuxai",
-            "stars": 1985,
+            "stars": 1986,
             "topics": [
               "ai",
               "assistant",
@@ -1442,8 +1442,8 @@
             "id": 1158008171,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-24T09:14:04Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-28T14:54:54Z",
+            "open_issues": 1,
             "owner": "timvw",
             "repo": "tmux-assistant-resurrect",
             "stars": 109,
@@ -1467,7 +1467,7 @@
             "open_issues": 7,
             "owner": "accessd",
             "repo": "tmux-agent-indicator",
-            "stars": 103,
+            "stars": 104,
             "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
@@ -1505,7 +1505,7 @@
             "id": 1193559783,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-11T14:03:38Z",
+            "last_commit": "2026-11-28T13:23:19Z",
             "open_issues": 2,
             "owner": "mjjo16",
             "repo": "marmonitor",
@@ -1755,7 +1755,7 @@
             "open_issues": 159,
             "owner": "morhetz",
             "repo": "gruvbox",
-            "stars": 15849,
+            "stars": 15850,
             "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
@@ -1805,7 +1805,7 @@
             "open_issues": 32,
             "owner": "jimeh",
             "repo": "tmux-themepack",
-            "stars": 1756,
+            "stars": 1755,
             "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
@@ -3407,7 +3407,7 @@
             "open_issues": 11,
             "owner": "Morantron",
             "repo": "tmux-fingers",
-            "stars": 1490,
+            "stars": 1491,
             "topics": [
               "hint",
               "keyboard-shortcuts",
@@ -3495,7 +3495,7 @@
             "open_issues": 48,
             "owner": "fcsonline",
             "repo": "tmux-thumbs",
-            "stars": 1105,
+            "stars": 1106,
             "topics": [
               "rust",
               "tmux",
@@ -3679,7 +3679,7 @@
             "open_issues": 13,
             "owner": "eduwass",
             "repo": "tmux-palette",
-            "stars": 413,
+            "stars": 414,
             "topics": [
               "cli",
               "command-palette",
@@ -3876,7 +3876,7 @@
             "open_issues": 4,
             "owner": "roosta",
             "repo": "tmux-fuzzback",
-            "stars": 189,
+            "stars": 188,
             "topics": [
               "fuzzy-search",
               "fzf",
@@ -3931,7 +3931,7 @@
             "open_issues": 3,
             "owner": "ilya-manin",
             "repo": "tmux-spotify",
-            "stars": 127,
+            "stars": 128,
             "topics": [
               "spotify",
               "tmux"
@@ -3976,7 +3976,7 @@
             "open_issues": 0,
             "owner": "navahas",
             "repo": "tmux-grimoire",
-            "stars": 114,
+            "stars": 115,
             "topics": [
               "bash",
               "floating-terminal",
@@ -4302,7 +4302,7 @@
             "open_issues": 0,
             "owner": "lost-melody",
             "repo": "tmux-command-palette",
-            "stars": 42,
+            "stars": 43,
             "topics": [
               "command-palette",
               "tmux",
@@ -4762,10 +4762,10 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2026-05-17T16:41:25Z",
-                "open_issues": 145,
+                "open_issues": 143,
                 "owner": "tmux-plugins",
                 "repo": "tpm",
-                "stars": 15197,
+                "stars": 15196,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.796Z"
@@ -4786,7 +4786,7 @@
                 "open_issues": 312,
                 "owner": "tmux-plugins",
                 "repo": "tmux-resurrect",
-                "stars": 13155,
+                "stars": 13153,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.796Z"
@@ -4876,7 +4876,7 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2023-05-21T21:00:27Z",
-                "open_issues": 54,
+                "open_issues": 53,
                 "owner": "tmux-plugins",
                 "repo": "tmux-copycat",
                 "stars": 1207,
@@ -5211,7 +5211,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:26:59.925Z",
+    "last_updated": "2026-11-28T17:10:53.465Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome resources for tmux",
@@ -5220,10 +5220,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-24T07:37:16Z",
-      "open_issues": 4,
+      "open_issues": 5,
       "owner": "rothgar",
       "repo": "awesome-tmux",
-      "stars": 10481,
+      "stars": 10484,
       "topics": [
         "awesome",
         "awesome-list",
