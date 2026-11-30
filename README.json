@@ -19,7 +19,7 @@
             "open_issues": 24,
             "owner": "gpakosz",
             "repo": ".tmux",
-            "stars": 25478,
+            "stars": 25477,
             "topics": [
               "cli",
               "conf",
@@ -237,11 +237,11 @@
             "id": 12398170,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T16:52:36Z",
-            "open_issues": 145,
+            "last_commit": "2026-11-30T01:51:22Z",
+            "open_issues": 144,
             "owner": "tmux-python",
             "repo": "tmuxp",
-            "stars": 4603,
+            "stars": 4604,
             "topics": [
               "cli",
               "cli-utilities",
@@ -273,7 +273,7 @@
             "open_issues": 0,
             "owner": "erikw",
             "repo": "tmux-powerline",
-            "stars": 3844,
+            "stars": 3845,
             "topics": [
               "bash",
               "configuration",
@@ -310,7 +310,7 @@
             "open_issues": 53,
             "owner": "joshmedeski",
             "repo": "sesh",
-            "stars": 2944,
+            "stars": 2947,
             "topics": [
               "productivity",
               "session-management",
@@ -409,7 +409,7 @@
             "open_issues": 53,
             "owner": "omerxx",
             "repo": "tmux-sessionx",
-            "stars": 1411,
+            "stars": 1412,
             "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
@@ -426,8 +426,8 @@
             "id": 59409425,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T16:50:03Z",
-            "open_issues": 117,
+            "last_commit": "2026-11-30T01:57:11Z",
+            "open_issues": 115,
             "owner": "tmux-python",
             "repo": "libtmux",
             "stars": 1219,
@@ -481,11 +481,11 @@
             "id": 635097749,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-09T22:02:42Z",
+            "last_commit": "2026-11-30T20:25:04Z",
             "open_issues": 0,
             "owner": "fabioluciano",
             "repo": "tmux-powerkit",
-            "stars": 623,
+            "stars": 624,
             "topics": [
               "tmux",
               "tmux-framework",
@@ -553,7 +553,7 @@
             "open_issues": 12,
             "owner": "GianlucaP106",
             "repo": "mynav",
-            "stars": 248,
+            "stars": 247,
             "topics": [
               "cli",
               "development",
@@ -969,7 +969,7 @@
             "id": 607500285,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-02-19T06:00:03Z",
+            "last_commit": "2026-11-30T20:23:45Z",
             "open_issues": 2,
             "owner": "austinwilcox",
             "repo": "disconnected",
@@ -1286,8 +1286,8 @@
             "id": 1267331153,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-24T04:00:26Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-30T17:09:07Z",
+            "open_issues": 2,
             "owner": "wilhelm-murdoch",
             "repo": "glazier",
             "stars": 2,
@@ -1348,7 +1348,7 @@
             "open_issues": 104,
             "owner": "SeemSeam",
             "repo": "claude_codex_bridge",
-            "stars": 3637,
+            "stars": 3638,
             "topics": [
               "ai-coding",
               "ai-collaboration",
@@ -1413,11 +1413,11 @@
             "id": 1179069237,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T11:08:59Z",
-            "open_issues": 11,
+            "last_commit": "2026-11-30T20:59:38Z",
+            "open_issues": 8,
             "owner": "wavyrai",
             "repo": "tmux-ide",
-            "stars": 571,
+            "stars": 578,
             "topics": [
               "agent-orchestration",
               "claude-code",
@@ -1755,7 +1755,7 @@
             "open_issues": 159,
             "owner": "morhetz",
             "repo": "gruvbox",
-            "stars": 15849,
+            "stars": 15850,
             "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
@@ -1773,10 +1773,10 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-10-15T12:58:37Z",
-            "open_issues": 43,
+            "open_issues": 44,
             "owner": "catppuccin",
             "repo": "tmux",
-            "stars": 3223,
+            "stars": 3224,
             "topics": [
               "catppuccin",
               "colors",
@@ -2407,10 +2407,10 @@
             "language": "Shell",
             "license": "GPL-3.0",
             "last_commit": "2026-10-24T05:41:55Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "2KAbhishek",
             "repo": "tmux2k",
-            "stars": 477,
+            "stars": 478,
             "topics": [
               "cli",
               "plugin",
@@ -3436,7 +3436,7 @@
             "open_issues": 25,
             "owner": "Ataraxy-Labs",
             "repo": "opensessions",
-            "stars": 1243,
+            "stars": 1246,
             "topics": [
               "agent-orchestration",
               "amp",
@@ -3569,7 +3569,7 @@
             "open_issues": 14,
             "owner": "wfxr",
             "repo": "tmux-fzf-url",
-            "stars": 742,
+            "stars": 743,
             "topics": [
               "cli",
               "fzf",
@@ -4765,7 +4765,7 @@
                 "open_issues": 143,
                 "owner": "tmux-plugins",
                 "repo": "tpm",
-                "stars": 15199,
+                "stars": 15202,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.796Z"
@@ -4786,7 +4786,7 @@
                 "open_issues": 312,
                 "owner": "tmux-plugins",
                 "repo": "tmux-resurrect",
-                "stars": 13154,
+                "stars": 13156,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.796Z"
@@ -4807,7 +4807,7 @@
                 "open_issues": 97,
                 "owner": "tmux-plugins",
                 "repo": "tmux-continuum",
-                "stars": 4113,
+                "stars": 4115,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.796Z"
@@ -4828,7 +4828,7 @@
                 "open_issues": 49,
                 "owner": "tmux-plugins",
                 "repo": "tmux-yank",
-                "stars": 3124,
+                "stars": 3125,
                 "topics": [
                   "clipboard",
                   "cygwin",
@@ -4900,7 +4900,7 @@
                 "open_issues": 9,
                 "owner": "tmux-plugins",
                 "repo": "tmux-pain-control",
-                "stars": 871,
+                "stars": 872,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.796Z"
@@ -5026,7 +5026,7 @@
                 "open_issues": 0,
                 "owner": "azorng",
                 "repo": "tmux-smooth-scroll",
-                "stars": 81,
+                "stars": 82,
                 "topics": [
                   "plugin",
                   "scroll",
@@ -5211,7 +5211,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:09:41.568Z",
+    "last_updated": "2026-11-30T21:39:53.894Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome resources for tmux",
@@ -5220,10 +5220,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-24T07:37:16Z",
-      "open_issues": 5,
+      "open_issues": 6,
       "owner": "rothgar",
       "repo": "awesome-tmux",
-      "stars": 10488,
+      "stars": 10490,
       "topics": [
         "awesome",
         "awesome-list",
