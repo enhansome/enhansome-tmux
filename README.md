@@ -33,30 +33,30 @@ List of helpful tmux links for various tutorials, plugins, and configuration set
 
 ## Configuration
 
-* [Oh My Tmux!](https://github.com/gpakosz/.tmux) ⭐ 25,480 | 🐛 24 | 🌐 Shell | 📅 2026-10-21 Powerline-like theme, vim bindings, SSH aware, improved maximize pane, ...
+* [Oh My Tmux!](https://github.com/gpakosz/.tmux) ⭐ 25,482 | 🐛 24 | 🌐 Shell | 📅 2026-10-21 Powerline-like theme, vim bindings, SSH aware, improved maximize pane, ...
 * [Example tmux config](https://github.com/tony/tmux-config) ⭐ 1,872 | 🐛 10 | 🌐 Shell | 📅 2026-05-24 :green\_book: Example tmux configuration - screen + vim key-bindings, system stat, cpu load bar
 * [tmux-extra](https://github.com/brandur/tmux-extra) ⭐ 120 | 🐛 2 | 🌐 Shell | 📅 2011-09-03 Configuration and scripts for sane Tmux default behavior
 * [mooks](https://github.com/TomhetArkitektur/mooks) ⭐ 30 | 🐛 2 | 🌐 Shell | 📅 2025-07-11 A minimal tmux configuration framework designed for well-structured modular setups
-* [tmux-keybtest](https://github.com/jaclu/tmux-keybtest) ⭐ 8 | 🐛 0 | 🌐 Shell | 📅 2026-11-05 Check what keys tmux can detect from the terminal being used.
+* [tmux-keybtest](https://github.com/jaclu/tmux-keybtest) ⭐ 8 | 🐛 0 | 🌐 Shell | 📅 2026-12-02 Check what keys tmux can detect from the terminal being used.
 * [Guide to customizing tmux.conf](https://hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/)
 * [practical tmux](https://mutelight.org/practical-tmux)
 * [tmux yank to system clipboard](https://www.grailbox.com/2020/08/use-system-clipboard-for-vi-copy-mode-in-tmux-in-macos-and-linux/) A way to get the System Clipboard to work with tmux yank on a Mac via `pbcopy` and linux via `xclip`
 
 ## <a name="tools"></a>Tools and session management
 
-* [powerline](https://github.com/powerline/powerline) ⭐ 14,861 | 🐛 243 | 🌐 Python | 📅 2026-03-11 Statusline plugin for vim, and provides statuslines and prompts for several other applications including tmux
+* [powerline](https://github.com/powerline/powerline) ⭐ 14,862 | 🐛 243 | 🌐 Python | 📅 2026-03-11 Statusline plugin for vim, and provides statuslines and prompts for several other applications including tmux
 * [tmuxinator](https://github.com/tmuxinator/tmuxinator) ⭐ 13,742 | 🐛 97 | 🌐 Ruby | 📅 2026-10-10 Manage complex tmux sessions easily
 * [vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator) ⭐ 6,323 | 🐛 91 | 🌐 Shell | 📅 2026-11-18 Vim and tmux integration
-* [tmuxp](https://github.com/tmux-python/tmuxp) ⭐ 4,604 | 🐛 145 | 🌐 Python | 📅 2026-12-01 :computer: tmux session manager and python library
-* [tmux-powerline](https://github.com/erikw/tmux-powerline) ⭐ 3,845 | 🐛 0 | 🌐 Shell | 📅 2026-10-08 A hackable statusbar for tmux consisting of dynamic & beautiful looking segments, inspired by vim-powerline, written purely in bash.
-* [sesh](https://github.com/joshmedeski/sesh) ⭐ 2,945 | 🐛 54 | 🌐 Go | 📅 2026-12-01 Smart session manager for the terminal
+* [tmuxp](https://github.com/tmux-python/tmuxp) ⭐ 4,605 | 🐛 147 | 🌐 Python | 📅 2026-12-02 :computer: tmux session manager and python library
+* [tmux-powerline](https://github.com/erikw/tmux-powerline) ⭐ 3,845 | 🐛 0 | 🌐 Shell | 📅 2026-12-02 A hackable statusbar for tmux consisting of dynamic & beautiful looking segments, inspired by vim-powerline, written purely in bash.
+* [sesh](https://github.com/joshmedeski/sesh) ⭐ 2,948 | 🐛 53 | 🌐 Go | 📅 2026-12-03 Smart session manager for the terminal
 * [teamocil](https://github.com/remi/teamocil) ⭐ 2,404 | 🐛 22 | 🌐 Ruby | 📅 2021-03-10 A simple tool used to automatically create windows and panes in tmux with YAML files
 * [xpanes](https://github.com/greymd/tmux-xpanes) ⭐ 2,115 | 🐛 20 | 🌐 Shell | 📅 2026-05-05 Awesome tmux-based terminal divider
 * [tmuxifier](https://github.com/jimeh/tmuxifier) ⭐ 1,492 | 🐛 43 | 🌐 Shell | 📅 2026-10-18 Tmuxify your Tmux. Powerful session, window & pane management for Tmux.
 * [sessionx](https://github.com/omerxx/tmux-sessionx) ⭐ 1,413 | 🐛 53 | 🌐 Shell | 📅 2026-10-21 A Tmux session manager, with preview, fuzzy finding, and MORE
-* [libtmux](https://github.com/tmux-python/libtmux) ⭐ 1,219 | 🐛 116 | 🌐 Python | 📅 2026-12-01 Python API for tmux
+* [libtmux](https://github.com/tmux-python/libtmux) ⭐ 1,218 | 🐛 118 | 🌐 Python | 📅 2026-12-02 Python API for tmux
 * [smug](https://github.com/ivaaaan/smug) ⭐ 911 | 🐛 12 | 🌐 Go | 📅 2026-06-30 A session manager for tmux written in Go
-* [tmux-powerkit](https://github.com/fabioluciano/tmux-powerkit) ⭐ 624 | 🐛 0 | 🌐 Shell | 📅 2026-11-30 A tmux framework to create and distribute plugins and themes - Already have 36+ plugins, and 2 themes.
+* [tmux-powerkit](https://github.com/fabioluciano/tmux-powerkit) ⭐ 625 | 🐛 0 | 🌐 Shell | 📅 2026-11-30 A tmux framework to create and distribute plugins and themes - Already have 36+ plugins, and 2 themes.
 * [dmux](https://github.com/zdcthomas/dmux) ⭐ 377 | 🐛 9 | 🌐 Nix | 📅 2026-09-27 Configurable tmux workspace manager written in Rust
 * [t](https://github.com/joshmedeski/t-smart-tmux-session-manager) ⭐ 349 | 🐛 0 | 🌐 Shell | 📅 2024-01-18 The smart tmux session manager
 * [mynav](https://github.com/GianlucaP106/mynav) ⭐ 247 | 🐛 12 | 🌐 Go | 📅 2025-09-28 Workspace and session management TUI built on tmux
@@ -99,11 +99,11 @@ List of helpful tmux links for various tutorials, plugins, and configuration set
 
 Tools and plugins for running, monitoring, and managing AI coding agents in tmux.
 
-* [ccb](https://github.com/SeemSeam/claude_codex_bridge) ⭐ 3,639 | 🐛 104 | 🌐 Python | 📅 2026-11-25 A CLI tool to orchestrate multiple LLMs (Claude, Gemini, etc.) in tmux panes with cross-agent interaction
-* [tmuxai](https://github.com/alvinunreal/tmuxai) ⭐ 1,986 | 🐛 8 | 🌐 Go | 📅 2026-12-01 AI-Powered, Non-Intrusive Terminal Assistant
-* [tmux-ide](https://github.com/wavyrai/tmux-ide) ⭐ 577 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02 Terminal app for tmux that shows which coding agents (Claude Code, Codex, etc.) are working, blocked or done across sessions, with notifications and session restore
+* [ccb](https://github.com/SeemSeam/claude_codex_bridge) ⭐ 3,636 | 🐛 104 | 🌐 Python | 📅 2026-11-25 A CLI tool to orchestrate multiple LLMs (Claude, Gemini, etc.) in tmux panes with cross-agent interaction
+* [tmuxai](https://github.com/alvinunreal/tmuxai) ⭐ 1,987 | 🐛 7 | 🌐 Go | 📅 2026-12-03 AI-Powered, Non-Intrusive Terminal Assistant
+* [tmux-ide](https://github.com/wavyrai/tmux-ide) ⭐ 576 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-03 Terminal app for tmux that shows which coding agents (Claude Code, Codex, etc.) are working, blocked or done across sessions, with notifications and session restore
 * [tmux-assistant-resurrect](https://github.com/timvw/tmux-assistant-resurrect) ⭐ 109 | 🐛 1 | 🌐 Shell | 📅 2026-11-28 Persist and restore AI assistant sessions (Claude Code, Codex CLI, etc.) across tmux restarts
-* [tmux-agent-indicator](https://github.com/accessd/tmux-agent-indicator) ⭐ 104 | 🐛 7 | 🌐 Shell | 📅 2026-10-26 Track AI agent state (Claude, Codex, etc.) with pane borders, background colors, window titles, and status bar icons.
+* [tmux-agent-indicator](https://github.com/accessd/tmux-agent-indicator) ⭐ 105 | 🐛 7 | 🌐 Shell | 📅 2026-10-26 Track AI agent state (Claude, Codex, etc.) with pane borders, background colors, window titles, and status bar icons.
 * [tmux-scout](https://github.com/qeesung/tmux-scout) ⭐ 30 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29 A tmux plugin for monitoring and navigating AI coding sessions.
 * [marmonitor](https://github.com/mjjo16/marmonitor) ⭐ 27 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28 Tmux status bar monitor for local AI coding sessions (Claude Code, Codex, Gemini). Track agent activity, enrich sessions with metadata, and provide interactive popups and session jumping.
 * [forestui](https://github.com/flipbit03/forestui) ⭐ 26 | 🐛 5 | 🌐 Rust | 📅 2026-10-14 A Rust TUI for managing Git worktrees in tmux, with Claude Code session tracking and GitHub issue integration
@@ -117,12 +117,12 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 
 ## Themes
 
-* [gruvbox-tmux](https://gitlab.com/motaz-shokry/gruvbox-tmux): A clean Tmux theme that follows the [gruvbox](https://github.com/morhetz/gruvbox) ⭐ 15,849 | 🐛 159 | 🌐 Vim Script | 📅 2026-09-18 colors
+* [gruvbox-tmux](https://gitlab.com/motaz-shokry/gruvbox-tmux): A clean Tmux theme that follows the [gruvbox](https://github.com/morhetz/gruvbox) ⭐ 15,851 | 🐛 159 | 🌐 Vim Script | 📅 2026-09-18 colors
 * [catppuccin](https://github.com/catppuccin/tmux) ⭐ 3,224 | 🐛 44 | 🌐 Shell | 📅 2026-10-15 Catppuccin `Latte`, `Frappe`, `Macchiato`, and `Mocha` themes for tmux.
 * [tmux-themepack](https://github.com/jimeh/tmux-themepack) ⭐ 1,756 | 🐛 32 | 🌐 Go | 📅 2024-05-31 Various themes for tmux
 * [nord tmux](https://github.com/nordtheme/tmux) ⭐ 1,210 | 🐛 45 | 🌐 JavaScript | 📅 2024-04-07 An arctic, north-bluish clean and elegant tmux color theme.
 * [tmux-colors-solarized](https://github.com/seebi/tmux-colors-solarized) ⭐ 1,103 | 🐛 6 | 🌐 Shell | 📅 2022-06-09 A color theme for the tmux terminal multiplexer using Ethan Schoonover’s Solarized color scheme
-* [dracula/tmux](https://github.com/dracula/tmux) ⭐ 860 | 🐛 57 | 🌐 Shell | 📅 2026-10-14 🧛🏻‍♂️ The official [dracula theme](https://draculatheme.com/) for tmux
+* [dracula/tmux](https://github.com/dracula/tmux) ⭐ 861 | 🐛 57 | 🌐 Shell | 📅 2026-10-14 🧛🏻‍♂️ The official [dracula theme](https://draculatheme.com/) for tmux
 * [tmux-power](https://github.com/wfxr/tmux-power) ⭐ 708 | 🐛 6 | 🌐 Shell | 📅 2026-07-01 8 powerline style themes for tmux, easily to expand.
 * [tmux-gruvbox](https://github.com/egel/tmux-gruvbox) ⭐ 703 | 🐛 13 | 🌐 Shell | 📅 2026-12-01 Light and dark tmux theme
 * [tokyo-night-tmux](https://github.com/janoamaral/tokyo-night-tmux) ⭐ 583 | 🐛 5 | 🌐 Shell | 📅 2026-08-15 tokyo-night theme for tmux
@@ -132,7 +132,7 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 * [tmux-ukiyo](https://github.com/Nybkox/tmux-ukiyo) ⭐ 146 | 🐛 1 | 🌐 Shell | 📅 2026-09-12 Multi-theme status bar (formerly tmux-kanagawa) with a menu for on-the-fly config changes.
 * [tmux-dark-notify](https://github.com/erikw/tmux-dark-notify) ⭐ 101 | 🐛 0 | 🌐 Shell | 📅 2026-02-08 - Make tmux's theme follow macOS dark/light mode.
 * [tmux-oasis](https://github.com/uhs-robert/tmux-oasis) ⭐ 76 | 🐛 0 | 🌐 Shell | 📅 2026-11-25: Desert theme pack with 12 variants for every color of the rainbow and a dynamic statusline for all tmux modes.
-* [tomorrow](https://github.com/edouard-lopez/tmux-tomorrow/) ⭐ 50 | 🐛 1 | 🌐 Shell | 📅 2025-10-24: 5 flavors of Tomorrow theme based on specifications from [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme) ⭐ 13,976 | 🐛 87 | 🌐 CSS | 📅 2022-07-09 (*i.e.* *dark*/*blue* and *light*).
+* [tomorrow](https://github.com/edouard-lopez/tmux-tomorrow/) ⭐ 50 | 🐛 1 | 🌐 Shell | 📅 2025-10-24: 5 flavors of Tomorrow theme based on specifications from [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme) ⭐ 13,975 | 🐛 87 | 🌐 CSS | 📅 2022-07-09 (*i.e.* *dark*/*blue* and *light*).
 * [tmux-base16-statusline](https://github.com/jatap/tmux-base16-statusline) ⭐ 28 | 🐛 1 | 🌐 Shell | 📅 2023-09-17 Statusline based on [base16-shell](https://github.com/chriskempson/base16-shell) ⭐ 282 | 🐛 70 | 🌐 Shell | 📅 2024-06-30
 * [tmux-snazzy](https://github.com/ivnvxd/tmux-snazzy) ⭐ 28 | 🐛 0 | 📅 2023-07-31 Elegant tmux theme with bright colors
 * [cole-tmux](https://github.com/thekylehuang/cole-tmux) ⭐ 13 | 🐛 0 | 🌐 Shell | 📅 2026-05-29 Stationery-inspired minimal theme displayed in vintage earth tones
@@ -140,7 +140,7 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 
 ## Status Bar
 
-* [tmux-mem-cpu-load](https://github.com/thewtex/tmux-mem-cpu-load) ⭐ 1,135 | 🐛 2 | 🌐 C++ | 📅 2026-08-04 CPU, RAM memory, and load monitor for use with tmux
+* [tmux-mem-cpu-load](https://github.com/thewtex/tmux-mem-cpu-load) ⭐ 1,136 | 🐛 2 | 🌐 C++ | 📅 2026-08-04 CPU, RAM memory, and load monitor for use with tmux
 * [gitmux](https://github.com/arl/gitmux) ⭐ 802 | 🐛 2 | 🌐 Go | 📅 2026-11-08 Show Git status in tmux status bar
 * [tmux-prefix-highlight](https://github.com/tmux-plugins/tmux-prefix-highlight) ⭐ 674 | 🐛 7 | 🌐 Shell | 📅 2025-03-01 Plugin that highlights when you press tmux prefix key
 * [tmux-battery](https://github.com/tmux-plugins/tmux-battery) ⭐ 574 | 🐛 6 | 🌐 Shell | 📅 2025-12-30 Plug and play battery percentage and icon indicator for Tmux.
@@ -169,7 +169,7 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 * [tmux-nordvpn](https://github.com/maxrodrigo/tmux-nordvpn) ⭐ 19 | 🐛 3 | 🌐 Shell | 📅 2023-05-07 Monitor the current NordVPN connection status.
 * [tmux-plugin-playerctl](https://github.com/richin13/tmux-plugin-playerctl) ⭐ 16 | 🐛 0 | 🌐 Shell | 📅 2024-11-17 Display [MPRIS](https://www.freedesktop.org/wiki/Specifications/mpris-spec/) metadata in Tmux (Spotify, Clementine, VLC, etc)
 * [tmux-cpu-info](https://github.com/jdx/tmux-cpu-info) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2017-08-25 CPU usage gauge to status bar
-* [tmux-packet-loss](https://github.com/jaclu/tmux-packet-loss) ⭐ 15 | 🐛 1 | 🌐 Shell | 📅 2026-11-05 - Displays packet loss % if at or above the specified threshold level
+* [tmux-packet-loss](https://github.com/jaclu/tmux-packet-loss) ⭐ 15 | 🐛 1 | 🌐 Shell | 📅 2026-12-02 - Displays packet loss % if at or above the specified threshold level
 * [tmux-spotify-info](https://github.com/Feqzz/tmux-spotify-info) ⭐ 15 | 🐛 1 | 🌐 Shell | 📅 2023-04-16 Spotify track info on your status bar (Linux)
 * [tmux-mullvad](https://github.com/jaclu/tmux-mullvad) ⭐ 14 | 🐛 0 | 🌐 Shell | 📅 2024-08-24 - Keep track of [Mullvad VPN](https://mullvad.net/) status.
 * [tmux-current-pane-hostname](https://github.com/tony-sol/tmux-current-pane-hostname) ⭐ 12 | 🐛 0 | 🌐 Shell | 📅 2025-12-15 Show current user and hostname in ssh sessions
@@ -191,19 +191,19 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 ## Plugins
 
 * [tmux-fingers](https://github.com/Morantron/tmux-fingers) ⭐ 1,491 | 🐛 11 | 🌐 Crystal | 📅 2026-06-22 copy pasting in terminal with vimium/vimperator like hints.
-* [opensessions](https://github.com/Ataraxy-Labs/opensessions) ⭐ 1,246 | 🐛 25 | 🌐 Rust | 📅 2026-06-23 Persistent tmux sidebar for session switching, agent status, git context, and instant jumps across sessions.
+* [opensessions](https://github.com/Ataraxy-Labs/opensessions) ⭐ 1,245 | 🐛 25 | 🌐 Rust | 📅 2026-06-23 Persistent tmux sidebar for session switching, agent status, git context, and instant jumps across sessions.
 * [extrakto](https://github.com/laktak/extrakto) ⭐ 1,161 | 🐛 2 | 🌐 Python | 📅 2026-03-02 tmux clipboard copy and output completions
-* [tmux-thumbs](https://github.com/fcsonline/tmux-thumbs) ⭐ 1,106 | 🐛 48 | 🌐 Rust | 📅 2024-04-20 A lightning fast version of tmux-fingers written in Rust, copy/pasting tmux like vimium/vimperator
+* [tmux-thumbs](https://github.com/fcsonline/tmux-thumbs) ⭐ 1,105 | 🐛 48 | 🌐 Rust | 📅 2024-04-20 A lightning fast version of tmux-fingers written in Rust, copy/pasting tmux like vimium/vimperator
 * [tmux-better-mouse-mode](https://github.com/NHDaly/tmux-better-mouse-mode) ⭐ 991 | 🐛 15 | 🌐 Shell | 📅 2017-10-16 A tmux plugin to better manage and configure the mouse.
+* [tmux-fzf-url](https://github.com/wfxr/tmux-fzf-url) ⭐ 744 | 🐛 14 | 🌐 Shell | 📅 2026-08-13 For opening urls from browser quickly without mouse.
 * [tmux2html](https://github.com/tweekmonster/tmux2html) ⭐ 743 | 🐛 6 | 🌐 Python | 📅 2024-01-20 :cat2: Render full tmux windows or individual panes as HTML
-* [tmux-fzf-url](https://github.com/wfxr/tmux-fzf-url) ⭐ 743 | 🐛 14 | 🌐 Shell | 📅 2026-08-13 For opening urls from browser quickly without mouse.
-* [tmux-menus](https://github.com/jaclu/tmux-menus) ⭐ 548 | 🐛 0 | 🌐 Shell | 📅 2026-11-20 - Popup menus to help with managing your environment.
+* [tmux-menus](https://github.com/jaclu/tmux-menus) ⭐ 548 | 🐛 0 | 🌐 Shell | 📅 2026-12-02 - Popup menus to help with managing your environment.
 * [tmux-tilish](https://github.com/jabirali/tmux-tilish) ⭐ 494 | 🐛 2 | 🌐 Shell | 📅 2025-01-27 Turn tmux into a dynamic window manager with intuitive keybindings (inspired by i3wm/sway)
 * [tmux-jump](https://github.com/schasse/tmux-jump) ⭐ 484 | 🐛 10 | 🌐 Ruby | 📅 2026-10-31 Vimium/Easymotion like navigation for tmux.
 * [tmux-palette](https://github.com/eduwass/tmux-palette) ⭐ 414 | 🐛 13 | 🌐 TypeScript | 📅 2026-06-24 Raycast-style command palette with fuzzy search, custom commands, themes, and aliases via JSON config.
 * [tmux-notify](https://github.com/rickstaa/tmux-notify) ⭐ 286 | 🐛 11 | 🌐 Shell | 📅 2026-10-20 A plugin to notify you when processes are finished.
 * [tmux-1password](https://github.com/yardnsm/tmux-1password) ⭐ 277 | 🐛 5 | 🌐 Shell | 📅 2025-05-23 Access your 1Password login items in a tmux pane.
-* [tmux-session-wizard](https://github.com/27medkamal/tmux-session-wizard) ⭐ 268 | 🐛 1 | 🌐 Shell | 📅 2026-10-28 One prefix to control all your session creation, naming, switching, etc using [fzf](https://github.com/junegunn/fzf) ⭐ 84,715 | 🐛 341 | 🌐 Go | 📅 2026-12-01 & [zoxide](https://github.com/ajeetdsouza/zoxide) ⭐ 40,925 | 🐛 167 | 🌐 Rust | 📅 2026-12-01.
+* [tmux-session-wizard](https://github.com/27medkamal/tmux-session-wizard) ⭐ 268 | 🐛 1 | 🌐 Shell | 📅 2026-10-28 One prefix to control all your session creation, naming, switching, etc using [fzf](https://github.com/junegunn/fzf) ⭐ 84,759 | 🐛 341 | 🌐 Go | 📅 2026-12-01 & [zoxide](https://github.com/ajeetdsouza/zoxide) ⭐ 40,969 | 🐛 167 | 🌐 Rust | 📅 2026-12-03.
 * [tmux-modal](https://github.com/whame/tmux-modal) ⭐ 219 | 🐛 2 | 🌐 Shell | 📅 2024-11-03 - Execute complex tmux commands in just a few keystrokes with a modal mode that is designed to be efficient, easy to remember and comfortable.
 * [muxile](https://github.com/bjesus/muxile) ⭐ 195 | 🐛 0 | 🌐 Shell | 📅 2023-04-11 - View and control your tmux session from your mobile.
 * [dwm.tmux](https://github.com/saysjonathan/dwm.tmux) ⭐ 192 | 🐛 0 | 🌐 Shell | 📅 2026-04-30 dwm-inspired tiling pane and window manager for Tmux.
@@ -241,11 +241,11 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 * [tmux-pianobar](https://github.com/GoHarder/tmux-pianobar) ⭐ 7 | 🐛 0 | 🌐 Shell | 📅 2023-09-13 A menu and status bar widget for Pianobar
 * [back-in-5](https://github.com/hamolicious/back-in-5) ⭐ 5 | 🐛 0 | 🌐 Shell | 📅 2025-04-26 display a "Back soon" message for remote collaboration
 * [tmux-gh](https://github.com/tardunge/tmux-gh) ⭐ 5 | 🐛 0 | 🌐 Shell | 📅 2024-08-07 - Tmux plugin to fetch the github helper profile. Displays, the currently actively authenticated git username.
-* [tmux-timetrap](https://github.com/croxarens/tmux-timetrap) ⭐ 3 | 🐛 0 | 🌐 Shell | 📅 2026-03-20 Keep your time tracked directly with TMUX (The plugin is just a wrapper for [timetrap](https://github.com/samg/timetrap) ⭐ 1,513 | 🐛 33 | 🌐 Ruby | 📅 2025-03-12)
+* [tmux-timetrap](https://github.com/croxarens/tmux-timetrap) ⭐ 3 | 🐛 0 | 🌐 Shell | 📅 2026-03-20 Keep your time tracked directly with TMUX (The plugin is just a wrapper for [timetrap](https://github.com/samg/timetrap) ⭐ 1,512 | 🐛 33 | 🌐 Ruby | 📅 2025-03-12)
 * [tmux-ctrl](https://github.com/MunifTanjim/tmux-ctrl) ⭐ 1 | 🐛 0 | 🌐 Go | 📅 2026-08-25 Control tmux from the command line: session navigation, pane moving, and token extraction.
 * [tmux-plugins](https://github.com/tmux-plugins) Official tmux plugins
-  * [tmux-tpm](https://github.com/tmux-plugins/tpm) ⭐ 15,205 | 🐛 143 | 🌐 Shell | 📅 2026-05-17 Tmux Plugin Manager
-  * [tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect) ⭐ 13,158 | 🐛 312 | 🌐 Shell | 📅 2024-08-13 Persists tmux environment across system restarts.
+  * [tmux-tpm](https://github.com/tmux-plugins/tpm) ⭐ 15,208 | 🐛 143 | 🌐 Shell | 📅 2026-05-17 Tmux Plugin Manager
+  * [tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect) ⭐ 13,161 | 🐛 312 | 🌐 Shell | 📅 2024-08-13 Persists tmux environment across system restarts.
   * [tmux-continuum](https://github.com/tmux-plugins/tmux-continuum) ⭐ 4,115 | 🐛 97 | 🌐 Shell | 📅 2024-08-02 Continuous saving of tmux environment. Automatic restore when tmux is started. Automatic tmux start when computer is turned on.
   * [tmux-yank](https://github.com/tmux-plugins/tmux-yank) ⭐ 3,125 | 🐛 49 | 🌐 Shell | 📅 2024-03-24 Tmux plugin for copying to system clipboard. Works on OSX, Linux and Cygwin.
   * [tmux-logging](https://github.com/tmux-plugins/tmux-logging) ⭐ 1,263 | 🐛 38 | 🌐 Shell | 📅 2024-05-18 Easy logging and screen capturing for Tmux.
@@ -279,4 +279,4 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._

@@ -19,7 +19,7 @@
             "open_issues": 24,
             "owner": "gpakosz",
             "repo": ".tmux",
-            "stars": 25480,
+            "stars": 25482,
             "topics": [
               "cli",
               "conf",
@@ -128,7 +128,7 @@
             "id": 811016580,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-05T16:32:14Z",
+            "last_commit": "2026-12-02T21:58:36Z",
             "open_issues": 0,
             "owner": "jaclu",
             "repo": "tmux-keybtest",
@@ -164,7 +164,7 @@
             "open_issues": 243,
             "owner": "powerline",
             "repo": "powerline",
-            "stars": 14861,
+            "stars": 14862,
             "topics": [
               "bash",
               "fish",
@@ -237,11 +237,11 @@
             "id": 12398170,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:26:34Z",
-            "open_issues": 145,
+            "last_commit": "2026-12-02T09:00:34Z",
+            "open_issues": 147,
             "owner": "tmux-python",
             "repo": "tmuxp",
-            "stars": 4604,
+            "stars": 4605,
             "topics": [
               "cli",
               "cli-utilities",
@@ -269,7 +269,7 @@
             "id": 4647320,
             "language": "Shell",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-10-08T18:38:15Z",
+            "last_commit": "2026-12-02T13:05:12Z",
             "open_issues": 0,
             "owner": "erikw",
             "repo": "tmux-powerline",
@@ -301,16 +301,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Smart tmux session manager",
+            "description": "Smart multiplexer session manager",
             "homepage": null,
             "id": 736435794,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T20:07:06Z",
-            "open_issues": 54,
+            "last_commit": "2026-12-03T04:10:21Z",
+            "open_issues": 53,
             "owner": "joshmedeski",
             "repo": "sesh",
-            "stars": 2945,
+            "stars": 2948,
             "topics": [
               "productivity",
               "session-management",
@@ -426,11 +426,11 @@
             "id": 59409425,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:25:42Z",
-            "open_issues": 116,
+            "last_commit": "2026-12-02T08:58:53Z",
+            "open_issues": 118,
             "owner": "tmux-python",
             "repo": "libtmux",
-            "stars": 1219,
+            "stars": 1218,
             "topics": [
               "api",
               "cli",
@@ -485,7 +485,7 @@
             "open_issues": 0,
             "owner": "fabioluciano",
             "repo": "tmux-powerkit",
-            "stars": 624,
+            "stars": 625,
             "topics": [
               "tmux",
               "tmux-framework",
@@ -1186,7 +1186,7 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "alt-tab for tmux sessions.",
+            "description": "Alt-tab for tmux sessions.",
             "homepage": null,
             "id": 1196764975,
             "language": "Go",
@@ -1348,7 +1348,7 @@
             "open_issues": 104,
             "owner": "SeemSeam",
             "repo": "claude_codex_bridge",
-            "stars": 3639,
+            "stars": 3636,
             "topics": [
               "ai-coding",
               "ai-collaboration",
@@ -1386,11 +1386,11 @@
             "id": 968983324,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T20:08:36Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-03T07:37:34Z",
+            "open_issues": 7,
             "owner": "alvinunreal",
             "repo": "tmuxai",
-            "stars": 1986,
+            "stars": 1987,
             "topics": [
               "ai",
               "assistant",
@@ -1413,11 +1413,11 @@
             "id": 1179069237,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T04:57:16Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-03T07:28:28Z",
+            "open_issues": 10,
             "owner": "wavyrai",
             "repo": "tmux-ide",
-            "stars": 577,
+            "stars": 576,
             "topics": [
               "agent-orchestration",
               "claude-code",
@@ -1467,7 +1467,7 @@
             "open_issues": 7,
             "owner": "accessd",
             "repo": "tmux-agent-indicator",
-            "stars": 104,
+            "stars": 105,
             "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
@@ -1755,7 +1755,7 @@
             "open_issues": 159,
             "owner": "morhetz",
             "repo": "gruvbox",
-            "stars": 15849,
+            "stars": 15851,
             "topics": []
           },
           "first_seen": "2026-08-28T20:22:04.796Z"
@@ -1881,7 +1881,7 @@
             "open_issues": 57,
             "owner": "dracula",
             "repo": "tmux",
-            "stars": 860,
+            "stars": 861,
             "topics": [
               "dark-theme",
               "dracula",
@@ -2281,7 +2281,7 @@
             "open_issues": 2,
             "owner": "thewtex",
             "repo": "tmux-mem-cpu-load",
-            "stars": 1135,
+            "stars": 1136,
             "topics": [
               "cpu-monitoring",
               "cross-platform",
@@ -2985,7 +2985,7 @@
             "id": 472361806,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-05T18:07:12Z",
+            "last_commit": "2026-12-02T22:00:09Z",
             "open_issues": 1,
             "owner": "jaclu",
             "repo": "tmux-packet-loss",
@@ -3436,7 +3436,7 @@
             "open_issues": 25,
             "owner": "Ataraxy-Labs",
             "repo": "opensessions",
-            "stars": 1246,
+            "stars": 1245,
             "topics": [
               "agent-orchestration",
               "amp",
@@ -3495,7 +3495,7 @@
             "open_issues": 48,
             "owner": "fcsonline",
             "repo": "tmux-thumbs",
-            "stars": 1106,
+            "stars": 1105,
             "topics": [
               "rust",
               "tmux",
@@ -3529,6 +3529,33 @@
         },
         {
           "node_type": "item",
+          "title": "tmux-fzf-url",
+          "description": "For opening urls from browser quickly without mouse.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🚀 Quickly open urls on your terminal screen!",
+            "homepage": null,
+            "id": 128286304,
+            "language": "Shell",
+            "license": "NOASSERTION",
+            "last_commit": "2026-08-13T01:12:11Z",
+            "open_issues": 14,
+            "owner": "wfxr",
+            "repo": "tmux-fzf-url",
+            "stars": 744,
+            "topics": [
+              "cli",
+              "fzf",
+              "tmux",
+              "tmux-plugin",
+              "tui"
+            ]
+          },
+          "first_seen": "2026-08-28T20:22:04.796Z"
+        },
+        {
+          "node_type": "item",
           "title": "tmux2html",
           "description": "cat2: Render full tmux windows or individual panes as HTML",
           "children": [],
@@ -3555,33 +3582,6 @@
         },
         {
           "node_type": "item",
-          "title": "tmux-fzf-url",
-          "description": "For opening urls from browser quickly without mouse.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "🚀 Quickly open urls on your terminal screen!",
-            "homepage": null,
-            "id": 128286304,
-            "language": "Shell",
-            "license": "NOASSERTION",
-            "last_commit": "2026-08-13T01:12:11Z",
-            "open_issues": 14,
-            "owner": "wfxr",
-            "repo": "tmux-fzf-url",
-            "stars": 743,
-            "topics": [
-              "cli",
-              "fzf",
-              "tmux",
-              "tmux-plugin",
-              "tui"
-            ]
-          },
-          "first_seen": "2026-08-28T20:22:04.796Z"
-        },
-        {
-          "node_type": "item",
           "title": "tmux-menus",
           "description": "Popup menus to help with managing your environment.",
           "children": [],
@@ -3592,7 +3592,7 @@
             "id": 425347798,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-20T12:02:01Z",
+            "last_commit": "2026-12-02T16:14:28Z",
             "open_issues": 0,
             "owner": "jaclu",
             "repo": "tmux-menus",
@@ -4765,7 +4765,7 @@
                 "open_issues": 143,
                 "owner": "tmux-plugins",
                 "repo": "tpm",
-                "stars": 15205,
+                "stars": 15208,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.796Z"
@@ -4786,7 +4786,7 @@
                 "open_issues": 312,
                 "owner": "tmux-plugins",
                 "repo": "tmux-resurrect",
-                "stars": 13158,
+                "stars": 13161,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.796Z"
@@ -5211,7 +5211,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:07:53.232Z",
+    "last_updated": "2026-12-03T10:39:03.834Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome resources for tmux",
@@ -5223,7 +5223,7 @@
       "open_issues": 6,
       "owner": "rothgar",
       "repo": "awesome-tmux",
-      "stars": 10493,
+      "stars": 10494,
       "topics": [
         "awesome",
         "awesome-list",
